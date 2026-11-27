@@ -113,7 +113,4 @@ flowchart TD
 
 ## Ramificación
 
-El repositorio usa dos ramas:
-
-- **`master`**: versión estable, la que se entrega. Solo recibe cambios ya probados.
-- **`desarrollo`**: donde se hacen los cambios. Cuando una mejora funciona, se fusiona (merge) a `master`.
+El repositorio usa una sola rama, **`main`**, con la versión que se entrega.
