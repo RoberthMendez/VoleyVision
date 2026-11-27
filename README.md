@@ -115,5 +115,5 @@ flowchart TD
 
 El repositorio usa dos ramas:
 
-- **`main`**: versión estable, la que se entrega. Solo recibe cambios ya probados.
-- **`desarrollo`**: donde se hacen los cambios. Cuando una mejora funciona, se fusiona (merge) a `main`.
+- **`master`**: versión estable, la que se entrega. Solo recibe cambios ya probados.
+- **`desarrollo`**: donde se hacen los cambios. Cuando una mejora funciona, se fusiona (merge) a `master`.
