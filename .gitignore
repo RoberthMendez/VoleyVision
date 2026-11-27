@@ -1,0 +1,18 @@
+# Archivos que genera Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+
+# Resultados que guarda el programa
+resultados/
+
+# Presentaciones del curso (material del profesor)
+presentaciones/
