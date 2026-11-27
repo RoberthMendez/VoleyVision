@@ -6,6 +6,8 @@ Procesamiento de imágenes de voleibol con C++ y OpenCV.
 
 **Curso:** Visión artificial
 
+**Video**: https://youtu.be/nq2V-NQhusY
+
 ## Descripción
 
 VoleyVision es una aplicación de consola que aplica los temas del curso a imágenes de voleibol: un partido, un balón, y un grupo de balones. Desde un menú se escoge el tema y el programa abre ventanas de OpenCV con los resultados. Los parámetros se cambian con las flechas del teclado y el efecto se ve en vivo.
