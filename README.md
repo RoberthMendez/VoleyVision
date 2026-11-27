@@ -117,12 +117,3 @@ El repositorio usa dos ramas:
 
 - **`main`**: versión estable, la que se entrega. Solo recibe cambios ya probados.
 - **`desarrollo`**: donde se hacen los cambios. Cuando una mejora funciona, se fusiona (merge) a `main`.
-
-## Referencias
-
-- Zhang, Z. (2000). A flexible new technique for camera calibration. *IEEE Transactions on Pattern Analysis and Machine Intelligence, 22*(11), 1330–1334.
-- Otsu, N. (1979). A threshold selection method from gray-level histograms. *IEEE Transactions on Systems, Man, and Cybernetics, 9*(1), 62–66.
-- Canny, J. (1986). A computational approach to edge detection. *IEEE Transactions on Pattern Analysis and Machine Intelligence, 8*(6), 679–698.
-- Suzuki, S. y Abe, K. (1985). Topological structural analysis of digitized binary images by border following. *Computer Vision, Graphics, and Image Processing, 30*(1), 32–46.
-- Rublee, E., Rabaud, V., Konolige, K. y Bradski, G. (2011). ORB: An efficient alternative to SIFT or SURF. *IEEE International Conference on Computer Vision (ICCV)*, 2564–2571.
-- Las fotos del tablero de ajedrez (`left01.jpg` a `left14.jpg`) son las imágenes de ejemplo de OpenCV.
